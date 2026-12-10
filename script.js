@@ -6,7 +6,7 @@
   'use strict';
 
   /* Único lugar del número de WhatsApp (formato 52 + 10 dígitos). Vacío = se ocultan los CTA de WhatsApp. */
-  const WHATSAPP_NUMBER = '524481020835';
+  const WHATSAPP_NUMBER = '524481131970';
 
   const root = document.documentElement;
   const $ = (s, c) => (c || document).querySelector(s);

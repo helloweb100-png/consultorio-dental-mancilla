@@ -318,6 +318,12 @@ h3 { font: 700 1.35rem/1.25 var(--f-display); letter-spacing: -.01em; }
 .c3 h3 { color: var(--gold); }
 .card .btn { justify-self: start; text-align: left; }
 .card .btn--gold { background: var(--gold); }
+/* otros tratamientos (debajo de las especialidades) */
+.more { background: var(--violet-50); padding: 1rem 0 4rem; }
+.more h2 { font-size: clamp(1.5rem, 3.6vw, 2.3rem); max-width: 28ch; }
+.more .chips { margin-top: 1.4rem; }
+.more .chip { font-size: .95rem; padding: .6rem 1.1rem; }
+@media (min-width: 900px) { .esp.is-hpin + .more { padding-top: 4rem; } }
 /* animaciones de ilustraciones */
 .eyes { animation: blink 4s infinite; transform-origin: 150px 124px; }
 @keyframes blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }
